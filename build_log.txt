@@ -1,0 +1,29 @@
+The system cannot find the file specified.
+Running Gradle task 'assembleRelease'...                        
+The system cannot find the file specified.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 10740 bytes (99.3% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkReleaseAarMetadata'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction
+   > 2 issues were found when checking AAR metadata:
+
+       1.  Dependency 'androidx.activity:activity-ktx:1.11.0' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.7.0.
+
+       2.  Dependency 'androidx.activity:activity:1.11.0' requires Android Gradle plugin 8.9.1 or higher.
+
+           This build currently uses Android Gradle plugin 8.7.0.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 16s
+Running Gradle task 'assembleRelease'...                           17.0s
+Gradle task assembleRelease failed with exit code 1

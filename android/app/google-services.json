@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1046652750420",
+    "project_id": "electricalroot-bedbc",
+    "storage_bucket": "electricalroot-bedbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046652750420:android:8a7159eda4f0c9d5edbbc1",
+        "android_client_info": {
+          "package_name": "com.example.electrical_root"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1046652750420-g4s0tpgid282m4ccm1jqimfh3adftalg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.electrical_root",
+            "certificate_hash": "82b64606a7d4fd6e7dc5f2c09858ca2c2fde7a06"
+          }
+        },
+        {
+          "client_id": "1046652750420-ouibvcssmlodovnciupksr10tk1mivj7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjXe_1tvYHTjKUz73TI_kcrdQpsnwvcJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1046652750420-ouibvcssmlodovnciupksr10tk1mivj7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

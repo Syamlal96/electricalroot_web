@@ -1,0 +1,121 @@
+﻿Analyzing electrical_root...                                    
+
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\config\app_theme.dart:20:9 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\config\app_theme.dart:59:35 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\logic\dashboard_provider.dart:20:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\dashboard_provider.dart:26:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\dashboard_provider.dart:36:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\dashboard_provider.dart:38:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\dashboard_provider.dart:41:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:9:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:14:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:17:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:22:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:60:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:64:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:70:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:71:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:72:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:75:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\logic\project_provider.dart:77:7 - avoid_print
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\assets\assets_screen.dart:110:23 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\presentation\screens\auth\login_screen.dart:49:96 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\presentation\screens\auth\login_screen.dart:49:99 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\presentation\screens\auth\login_screen.dart:69:101 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\presentation\screens\auth\login_screen.dart:69:104 - unnecessary_underscores
+warning - Duplicate import - lib\presentation\screens\dashboard_screen.dart:5:8 - duplicate_import
+warning - The value of the local variable 'currencyFormat' isn't used - lib\presentation\screens\dashboard_screen.dart:81:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\dashboard_screen.dart:275:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\dashboard_screen.dart:287:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\dashboard_screen.dart:336:41 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\finance\add_transaction_screen.dart:92:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\finance\add_transaction_screen.dart:133:15 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\add_project_screen.dart:253:27 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\add_project_screen.dart:254:27 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\add_project_screen.dart:264:27 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\add_project_screen.dart:265:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\projects\add_project_screen.dart:382:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\projects\add_project_screen.dart:384:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\projects\boq_analysis_screen.dart:156:51 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\projects\boq_analysis_screen.dart:212:25 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\presentation\screens\projects\boq_analysis_screen.dart:287:39 - unnecessary_underscores
+   info - The variable name '_ResultRow' isn't a lowerCamelCase identifier - lib\presentation\screens\projects\boq_analysis_screen.dart:420:10 - non_constant_identifier_names
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\edit_contract_screen.dart:95:89 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\edit_contract_screen.dart:95:112 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\edit_contract_screen.dart:96:93 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\projects\edit_contract_screen.dart:96:116 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\projects\power_tab_screen.dart:78:21 - deprecated_member_use
+warning - Duplicate import - lib\presentation\screens\projects\project_detail_screen.dart:10:8 - duplicate_import
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\projects\project_detail_screen.dart:219:38 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\projects\project_list_screen.dart:106:58 - deprecated_member_use
+warning - Unused import: 'package:provider/provider.dart' - lib\presentation\screens\projects\sub_contract_detail_screen.dart:2:8 - unused_import
+warning - Unused import: '../../../logic/project_provider.dart' - lib\presentation\screens\projects\sub_contract_detail_screen.dart:4:8 - unused_import
+warning - The value of the local variable 'items' isn't used - lib\presentation\screens\projects\tabs\boq_tab.dart:18:19 - unused_local_variable
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\projects\tabs\field_details_tab.dart:157:54 - use_build_context_synchronously
+   info - The 'child' argument should be last in widget constructor invocations - lib\presentation\screens\projects\tabs\field_details_tab.dart:231:41 - sort_child_properties_last
+   info - The imported package 'path_provider' isn't a dependency of the importing package - lib\presentation\screens\projects\tabs\photos_tab.dart:4:8 - depend_on_referenced_packages
+   info - The imported package 'path' isn't a dependency of the importing package - lib\presentation\screens\projects\tabs\photos_tab.dart:5:8 - depend_on_referenced_packages
+   info - Don't invoke 'print' in production code - lib\presentation\screens\projects\tabs\photos_tab.dart:80:7 - avoid_print
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\reports\reports_screen.dart:178:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\reports\reports_screen.dart:292:29 - deprecated_member_use
+warning - The declaration '_ReportDescription' isn't referenced - lib\presentation\screens\reports\reports_screen.dart:332:7 - unused_element
+warning - Unused import: 'package:provider/provider.dart' - lib\presentation\screens\settings\backup_screen.dart:3:8 - unused_import
+warning - Unused import: '../../../logic/project_provider.dart' - lib\presentation\screens\settings\backup_screen.dart:8:8 - unused_import
+warning - Unused import: '../../../logic/transaction_provider.dart' - lib\presentation\screens\settings\backup_screen.dart:9:8 - unused_import
+warning - Unused import: '../../../logic/asset_provider.dart' - lib\presentation\screens\settings\backup_screen.dart:10:8 - unused_import
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\settings\backup_screen.dart:49:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\presentation\screens\settings\backup_screen.dart:70:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\settings\backup_screen.dart:83:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\settings\backup_screen.dart:86:29 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\presentation\screens\settings\backup_screen.dart:132:30 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\widgets\fy_selector_widget.dart:32:15 - deprecated_member_use
+warning - Unused import: '../screens/projects/boq_analysis_screen.dart' - lib\presentation\widgets\main_drawer.dart:7:8 - unused_import
+   info - The imported package 'http' isn't a dependency of the importing package - lib\services\google_drive_service.dart:4:8 - depend_on_referenced_packages
+   info - The imported package 'path_provider' isn't a dependency of the importing package - lib\services\google_drive_service.dart:5:8 - depend_on_referenced_packages
+warning - Unused import: 'package:path_provider/path_provider.dart' - lib\services\google_drive_service.dart:5:8 - unused_import
+warning - Unused import: 'dart:io' - lib\services\google_drive_service.dart:6:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\services\google_drive_service.dart:25:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\google_drive_service.dart:76:7 - avoid_print
+   info - Use 'rethrow' to rethrow a caught exception - lib\services\google_drive_service.dart:77:7 - use_rethrow_when_possible
+   info - Don't invoke 'print' in production code - lib\services\google_drive_service.dart:98:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\google_drive_service.dart:126:7 - avoid_print
+warning - Unused import: 'dart:typed_data' - lib\services\pdf_service.dart:1:8 - unused_import
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:60:15 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:172:15 - deprecated_member_use
+   info - Unnecessary use of string interpolation - lib\services\pdf_service.dart:207:23 - unnecessary_string_interpolations
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:257:15 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:299:15 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:354:15 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:525:15 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:568:19 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\services\pdf_service.dart:582:16 - unnecessary_to_list_in_spreads
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:723:16 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:795:16 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:822:14 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\services\pdf_service.dart:978:20 - unnecessary_to_list_in_spreads
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:1023:16 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:1206:14 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\services\pdf_service.dart:1232:14 - deprecated_member_use
+   info - The imported package 'path_provider' isn't a dependency of the importing package - lib\services\storage_service.dart:3:8 - depend_on_referenced_packages
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:17:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:40:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:45:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:49:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:108:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:114:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:127:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:132:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:136:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:151:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:159:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:163:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:168:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:172:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:178:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:200:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:212:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:222:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:225:7 - avoid_print
+   info - Use 'rethrow' to rethrow a caught exception - lib\services\storage_service.dart:226:7 - use_rethrow_when_possible
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
